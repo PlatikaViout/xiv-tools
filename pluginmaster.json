@@ -3,7 +3,7 @@
         "Author": "Plati",
         "Name": "Plati's HudNudge",
         "InternalName": "HudNudge",
-        "AssemblyVersion": "1.0.0.0",
+        "AssemblyVersion": "1.0.1.0",
         "Description": "Enhances the vanilla HUD Layout editor without replacing it, adding snapping, undo/redo, precise coordinate placement, and pixel nudging with arrow buttons or keyboard arrow keys.",
         "ApplicableVersion": "any",
         "Tags": [
@@ -19,8 +19,32 @@
         "IconUrl": "https://raw.githubusercontent.com/PlatikaViout/HudNudge/main/Data/hudnudge.png",
         "Punchline": "Precise vanilla HUD editing.",
         "AcceptsFeedback": true,
-        "DownloadLinkInstall": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.0.0/HudNudge.zip",
-        "DownloadLinkUpdate": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.0.0/HudNudge.zip",
-        "DownloadLinkTesting": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.0.0/HudNudge.zip"
+        "DownloadLinkInstall": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.0.1/HudNudge.zip",
+        "DownloadLinkUpdate": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.0.1/HudNudge.zip",
+        "DownloadLinkTesting": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.0.1/HudNudge.zip"
+    },
+    {
+        "Author": "Plati",
+        "Name": "Plati's PreviewLimit",
+        "InternalName": "PreviewLimit",
+        "AssemblyVersion": "0.9.0.0",
+        "Description": "Lifts the housing furnishing preview limit so several catalog items can be previewed in your house or yard at once.",
+        "ApplicableVersion": "any",
+        "Tags": [
+            "housing",
+            "furniture",
+            "preview",
+            "plati"
+        ],
+        "DalamudApiLevel": 15,
+        "LoadRequiredState": 0,
+        "LoadSync": false,
+        "CanUnloadAsync": false,
+        "LoadPriority": 0,
+        "Punchline": "Preview more than one furnishing at a time.",
+        "AcceptsFeedback": true,
+        "DownloadLinkInstall": "https://github.com/PlatikaViout/PreviewLimit/releases/download/v0.9.0/PreviewLimit.zip",
+        "DownloadLinkUpdate": "https://github.com/PlatikaViout/PreviewLimit/releases/download/v0.9.0/PreviewLimit.zip",
+        "DownloadLinkTesting": "https://github.com/PlatikaViout/PreviewLimit/releases/download/v0.9.0/PreviewLimit.zip"
     }
 ]

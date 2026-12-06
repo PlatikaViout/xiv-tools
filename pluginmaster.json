@@ -3,7 +3,7 @@
         "Author": "Plati",
         "Name": "Plati's HudNudge",
         "InternalName": "HudNudge",
-        "AssemblyVersion": "1.0.3.0",
+        "AssemblyVersion": "1.1.0.0",
         "Description": "Enhances the vanilla HUD Layout editor without replacing it, adding snapping, undo/redo, precise coordinate placement, pixel nudging and keyboard shortcuts.",
         "ApplicableVersion": "any",
         "Tags": [
@@ -20,9 +20,9 @@
         "RepoUrl": "https://github.com/PlatikaViout/HudNudge",
         "Punchline": "Precise vanilla HUD editing.",
         "AcceptsFeedback": true,
-        "DownloadLinkInstall": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.0.3/HudNudge.zip",
-        "DownloadLinkUpdate": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.0.3/HudNudge.zip",
-        "DownloadLinkTesting": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.0.3/HudNudge.zip"
+        "DownloadLinkInstall": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.1.0/HudNudge.zip",
+        "DownloadLinkUpdate": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.1.0/HudNudge.zip",
+        "DownloadLinkTesting": "https://github.com/PlatikaViout/HudNudge/releases/download/v1.1.0/HudNudge.zip"
     },
     {
         "Author": "Plati",

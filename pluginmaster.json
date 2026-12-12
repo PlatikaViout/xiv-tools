@@ -70,8 +70,8 @@
         "Punchline": "Alpha: pick a color for your chocobo and get the fruit to feed it.",
         "AcceptsFeedback": true,
         "RepoUrl": "https://github.com/PlatikaViout/ChocoboColors",
-        "DownloadLinkInstall": "https://github.com/PlatikaViout/ChocoboColors/releases/download/v.0.1.2/ChocoboColors.zip",
-        "DownloadLinkUpdate": "https://github.com/PlatikaViout/ChocoboColors/releases/download/v.0.1.2/ChocoboColors.zip",
-        "DownloadLinkTesting": "https://github.com/PlatikaViout/ChocoboColors/releases/download/v.0.1.2/ChocoboColors.zip"
+        "DownloadLinkInstall": "https://github.com/PlatikaViout/ChocoboColors/releases/download/v0.1.2/ChocoboColors.zip",
+        "DownloadLinkUpdate": "https://github.com/PlatikaViout/ChocoboColors/releases/download/v0.1.2/ChocoboColors.zip",
+        "DownloadLinkTesting": "https://github.com/PlatikaViout/ChocoboColors/releases/download/v0.1.2/ChocoboColors.zip"
     }
 ]
